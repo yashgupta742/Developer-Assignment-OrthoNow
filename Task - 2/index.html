@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OrthoNow | Expert Orthopaedic Consultation</title>
+
+    <meta name="description"
+        content="Book an expert orthopaedic consultation for knee and back pain at OrthoNow.">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+
+            font-family:Arial, Helvetica, sans-serif;
+            background:#f5f7fb;
+            color:#222;
+            line-height:1.6;
+
+        }
+
+        .container{
+
+            width:90%;
+            max-width:1150px;
+            margin:auto;
+
+        }
+
+        header{
+
+            background:#fff;
+            box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+        }
+
+        nav{
+
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:18px 0;
+
+        }
+
+        .logo{
+
+            font-size:30px;
+            color:#0d6efd;
+            font-weight:bold;
+
+        }
+
+        .call-btn{
+
+            background:#198754;
+            color:white;
+            text-decoration:none;
+            padding:12px 20px;
+            border-radius:8px;
+            font-weight:bold;
+
+        }
+
+        .hero{
+
+            padding:70px 0;
+
+        }
+
+        .hero-wrapper{
+
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:60px;
+            flex-wrap:wrap;
+
+        }
+
+        .hero-text{
+
+            flex:1;
+
+        }
+
+        .hero-text h1{
+
+            font-size:46px;
+            color:#003366;
+            margin-bottom:18px;
+
+        }
+
+        .hero-text p{
+
+            font-size:18px;
+            color:#555;
+            margin-bottom:25px;
+
+        }
+
+        .trust{
+
+            display:flex;
+            gap:18px;
+            flex-wrap:wrap;
+
+        }
+
+        .trust-box{
+
+            background:white;
+            padding:20px;
+            min-width:150px;
+            text-align:center;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,.08);
+
+        }
+
+        .trust-box h2{
+
+            color:#0d6efd;
+            margin-bottom:5px;
+
+        }
+
+        .form-card{
+
+            flex:1;
+            background:white;
+            padding:35px;
+            border-radius:12px;
+            box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+        }
+
+        .form-card h2{
+
+            text-align:center;
+            margin-bottom:25px;
+            color:#003366;
+
+        }
+
+        input,
+        select{
+
+            width:100%;
+            padding:15px;
+            margin-bottom:18px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:16px;
+
+        }
+
+        button{
+
+            width:100%;
+            padding:16px;
+            border:none;
+            border-radius:8px;
+            background:#198754;
+            color:white;
+            font-size:18px;
+            cursor:pointer;
+            transition:.3s;
+
+        }
+
+        button:hover{
+
+            background:#157347;
+
+        }
+
+        .note{
+
+            text-align:center;
+            font-size:13px;
+            color:#666;
+            margin-top:12px;
+
+        }
+
+        .benefits{
+
+            padding:70px 0;
+
+        }
+
+        .benefits h2{
+
+            text-align:center;
+            color:#003366;
+            margin-bottom:40px;
+
+        }
+
+        .benefit-grid{
+
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+            gap:22px;
+
+        }
+
+        .benefit{
+
+            background:white;
+            padding:28px;
+            border-radius:12px;
+            text-align:center;
+            box-shadow:0 5px 12px rgba(0,0,0,.08);
+
+        }
+
+        .benefit h3{
+
+            color:#0d6efd;
+            margin-bottom:12px;
+
+        }
+
+        .review-section{
+
+            padding:70px 0;
+            background:white;
+
+        }
+
+        .review-section h2{
+
+            text-align:center;
+            color:#003366;
+            margin-bottom:40px;
+
+        }
+
+        .reviews{
+
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+            gap:20px;
+
+        }
+
+        .review{
+
+            background:#f5f7fb;
+            padding:25px;
+            border-radius:10px;
+
+        }
+
+        .review h4{
+
+            color:#0d6efd;
+            margin-bottom:8px;
+
+        }
+
+        #thankYou{
+
+            display:none;
+            background:#e8fff0;
+            border:1px solid #b8e6c7;
+            padding:30px;
+            border-radius:10px;
+            text-align:center;
+
+        }
+
+        footer{
+
+            background:#003366;
+            color:white;
+            text-align:center;
+            padding:25px;
+            margin-top:60px;
+
+        }
+
+        @media(max-width:768px){
+
+            .hero-wrapper{
+
+                flex-direction:column;
+
+            }
+
+            .hero-text h1{
+
+                font-size:34px;
+
+            }
+
+            nav{
+
+                flex-direction:column;
+                gap:15px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+
+OrthoNow
+
+</div>
+
+<a href="tel:+919876543210" class="call-btn">
+
+Call Now
+
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="hero-wrapper">
+
+<div class="hero-text">
+
+<h1>
+
+Get an Expert Orthopaedic Opinion for Knee & Back Pain
+
+</h1>
+
+<p>
+
+Consult experienced orthopaedic specialists across 9 clinics in Bengaluru, Hyderabad and Chennai. Book your consultation in less than 30 seconds.
+
+</p>
+
+<div class="trust">
+
+<div class="trust-box">
+
+<h2>9+</h2>
+
+<p>Clinics</p>
+
+</div>
+
+<div class="trust-box">
+
+<h2>5000+</h2>
+
+<p>Happy Patients</p>
+
+</div>
+
+<div class="trust-box">
+
+<h2>4.8★</h2>
+
+<p>Patient Rating</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="form-card">
+
+<h2>
+
+Book Your Consultation
+
+</h2>
+
+<form id="consultationForm">
+
+<input
+type="text"
+id="name"
+placeholder="Your Name"
+required>
+
+<input
+type="tel"
+id="phone"
+placeholder="Phone Number"
+required>
+
+<select id="clinic" required>
+
+<option value="">Select Preferred Clinic</option>
+
+<option>Noida - atta Market</option>
+
+<option>Noida - Sector -18</option>
+
+<option>Bengaluru - Jayanagar</option>
+
+<option>Greater Noida - Alpha-2</option>
+
+<option>Hyderabad - Banjara Hills</option>
+
+<option>Delhi- Saroj Nagar</option>
+
+</select>
+
+<button type="submit">
+
+Book My Consultation
+
+</button>
+
+<p class="note">
+
+Your information is secure. Our team will contact you shortly.
+
+</p>
+
+</form>
+
+<div id="thankYou">
+
+<h2>
+
+Thank You!
+
+</h2>
+
+<p>
+
+Your consultation request has been received successfully.
+
+</p>
+
+<p>
+
+Our team will contact you within 30 minutes.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="benefits">
+
+<div class="container">
+
+<h2>
+
+Why Choose OrthoNow?
+
+</h2>
+
+<div class="benefit-grid">
+
+<div class="benefit">
+
+<h3>
+
+Experienced Specialists
+
+</h3>
+
+<p>
+
+Consult highly experienced orthopaedic doctors for knee, back and joint pain.
+
+</p>
+
+</div>
+
+<div class="benefit">
+
+<h3>
+
+Same Day Appointments
+
+</h3>
+
+<p>
+
+Quick appointment scheduling with minimum waiting time.
+
+</p>
+
+</div>
+
+<div class="benefit">
+
+<h3>
+
+Multiple Clinic Locations
+
+</h3>
+
+<p>
+
+Choose the nearest OrthoNow clinic across Bengaluru, Hyderabad and Chennai.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="review-section">
+
+<div class="container">
+
+<h2>
+
+What Our Patients Say
+
+</h2>
+
+<div class="reviews">
+
+<div class="review">
+
+<h4>⭐⭐⭐⭐⭐ Rahul Singh</h4>
+
+<p>
+
+"The doctor explained my knee problem clearly and I got an appointment the same day. Highly recommended."
+
+</p>
+
+</div>
+
+<div class="review">
+
+<h4>⭐⭐⭐⭐⭐ Khushi Gupta</h4>
+
+<p>
+
+"Very professional staff and excellent treatment for my back pain. Booking was simple and quick."
+
+</p>
+
+</div>
+
+<div class="review">
+
+<h4>⭐⭐⭐⭐⭐ Kartik Sharma</h4>
+
+<p>
+
+"Clean clinic, experienced doctors and friendly staff. My consultation experience was excellent."
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+
+© 2026 OrthoNow Healthcare. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+window.dataLayer = window.dataLayer || [];
+
+const form = document.getElementById("consultationForm");
+
+const thankYou = document.getElementById("thankYou");
+
+form.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+const name = document.getElementById("name").value.trim();
+
+const phone = document.getElementById("phone").value.trim();
+
+const clinic = document.getElementById("clinic").value;
+
+if(name===""){
+
+alert("Please enter your name.");
+
+return;
+
+}
+
+if(!/^[6-9]\d{9}$/.test(phone)){
+
+alert("Please enter a valid 10-digit mobile number.");
+
+return;
+
+}
+
+if(clinic===""){
+
+alert("Please select your preferred clinic.");
+
+return;
+
+}
+
+window.dataLayer.push({
+
+    event: "consultation_form_submitted",
+
+    patient_name: name,
+
+    phone_number: phone,
+
+    clinic_preference: clinic,
+
+    source: "Google Ads - Consultation Landing Page"
+
+});
+
+// Show event in browser console
+console.log("dataLayer Event Fired:", window.dataLayer);
+
+// Hide form
+form.style.display = "none";
+
+// Show thank you message
+thankYou.style.display = "block";
+
+});
+
+</script>
+
+</body>
+
+</html>
